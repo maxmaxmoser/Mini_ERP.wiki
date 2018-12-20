@@ -12,3 +12,10 @@ Welcome to the Mini_ERP wiki!
 * Affichage des dates de fin calculées (selon la logique décrite dans le tableur de planification)
 * Si un retard est détecté, il est affiché, et les ressources supplémentaires nécessaires pour respecter la deadline sont calculées et affichées
 * Ensuite, tapez "y" pour traiter un autre cas ou "n" pour quitter l'application
+
+# 3. **Édition des fichiers de configuration**
+* Cas
+[[https://github.com/maxmaxmoser/Mini_ERP/blob/master/images/config_cas.PNG|alt=config_cas]]
+
+* Projets
+[[https://github.com/maxmaxmoser/Mini_ERP/blob/master/images/config_projets.PNG|alt=config_projets]]
