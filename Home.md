@@ -15,7 +15,11 @@ Welcome to the Mini_ERP wiki!
 
 # 3. **Édition des fichiers de configuration**
 * Cas
+***
+
 [[https://github.com/maxmaxmoser/Mini_ERP/blob/master/images/config_cas.PNG|alt=config_cas]]
 
 * Projets
-[[https://github.com/maxmaxmoser/Mini_ERP/blob/master/images/config_projets.PNG|alt=config_projets]]
+***
+
+[[https://github.com/maxmaxmoser/Mini_ERP/blob/master/images/config_porjets.PNG|alt=config_porjets]]
